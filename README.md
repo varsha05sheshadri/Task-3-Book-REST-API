@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task 3: Book Management REST API
 
 A simple REST API built with **Node.js** and **Express.js** to perform CRUD (Create, Read, Update and Delete) operations on books. Book records are stored in an in-memory JavaScript array; no database is required.
@@ -136,3 +137,7 @@ Books are stored in a JavaScript array while the server is running. Changes are 
 ## Learning outcomes
 
 This project demonstrates REST API basics, Express routing, HTTP methods, JSON request/response handling, middleware, CRUD operations and API testing.
+=======
+# Task-3-Book-REST-API
+EST API for managing books using Node.js and Express.js
+>>>>>>> 739fa1fefaaf69f9f4ca218670ef36858cb4ac7f
